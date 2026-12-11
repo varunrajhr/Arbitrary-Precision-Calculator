@@ -10,7 +10,7 @@ bool is_operator(char ch)
 void help()
 {
     printf("USAGE:\n");
-    printf("    ./a.out <operand1> <operator> <operand2>\n");
+    printf("    ./apc.exe <operand1> <operator> <operand2>\n");
     printf("OPERATORS:\n");
     printf("    Addition:           +\n");
     printf("    Subtraction:        -\n");
